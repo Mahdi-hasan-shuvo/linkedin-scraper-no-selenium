@@ -1,0 +1,63 @@
+name: Bug report
+description: The free script fails or gives wrong output
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please check the [Troubleshooting table](https://github.com/Mahdi-hasan-shuvo/linkedin-scraper-no-selenium#-troubleshooting) first.
+
+        **Remove your LinkedIn cookie and any personal data from everything you paste here.** This page is public.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed my cookie, tokens and other people's personal data from the text and screenshots below.
+          required: true
+        - label: I copied a fresh cookie and tried again, and the problem is still there.
+          required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you get instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the kind of company page you used and any settings you changed. Leave out the cookie.
+      placeholder: |
+        1. Set company_link to https://www.linkedin.com/company/...
+        2. Ran python Leade_generation.py
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Error message or console output
+      description: Paste the traceback or the last lines printed. Cookie and personal data removed.
+      render: text
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "python --version"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Windows 11, macOS 15, Ubuntu 24.04 ..."
+    validations:
+      required: true
+  - type: input
+    id: requests
+    attributes:
+      label: requests version
+      placeholder: "pip show requests"

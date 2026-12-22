@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="sp-title">
+  <title id="sp-title">LinkedIn Scraper for Python — No Selenium, No Browser</title>
+  <defs>
+    <linearGradient id="sp-brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A66C2"/>
+      <stop offset="0.5" stop-color="#00C8FF"/>
+      <stop offset="1" stop-color="#7B2FF7"/>
+    </linearGradient>
+    <linearGradient id="sp-sub" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5FD4FF"/>
+      <stop offset="1" stop-color="#B79CFF"/>
+    </linearGradient>
+    <linearGradient id="sp-logo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A66C2"/>
+      <stop offset="0.55" stop-color="#00B4F0"/>
+      <stop offset="1" stop-color="#7B2FF7"/>
+    </linearGradient>
+    <linearGradient id="sp-bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="1" stop-color="#FF9F1A"/>
+    </linearGradient>
+    <radialGradient id="sp-glow-cyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00C8FF" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#00C8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp-glow-violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7B2FF7" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7B2FF7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp-glow-blue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0A66C2" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#0A66C2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="640" fill="#0B1220"/>
+  <circle cx="1040" cy="110" r="430" fill="url(#sp-glow-cyan)"/>
+  <circle cx="1210" cy="610" r="400" fill="url(#sp-glow-violet)"/>
+  <circle cx="90" cy="640" r="420" fill="url(#sp-glow-blue)"/>
+  <rect width="1280" height="8" fill="url(#sp-brand)"/>
+
+  <!-- logo -->
+  <g transform="translate(80 70) scale(0.78125)">
+    <rect width="128" height="128" rx="28" fill="url(#sp-logo-bg)"/>
+    <rect x="80" y="62" width="28" height="10" rx="5" fill="#FFFFFF" opacity="0.95"/>
+    <rect x="70" y="78" width="38" height="10" rx="5" fill="#FFFFFF" opacity="0.78"/>
+    <rect x="60" y="94" width="48" height="10" rx="5" fill="#FFFFFF" opacity="0.6"/>
+    <polygon points="60,14 24,72 48,72 40,114 80,54 55,54" fill="url(#sp-bolt)" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- headline -->
+  <text x="78" y="270" font-size="84" font-weight="700" fill="#FFFFFF" letter-spacing="-1.5">LinkedIn Scraper</text>
+  <text x="80" y="328" font-size="37" font-weight="600" fill="url(#sp-sub)">for Python — No Selenium, No Browser</text>
+  <text x="80" y="388" font-size="26" fill="#C7D2E3">Turn any company page into a CSV lead list</text>
+  <text x="80" y="423" font-size="26" fill="#C7D2E3">using plain HTTP requests.</text>
+
+  <!-- chips -->
+  <g font-size="21" font-weight="600">
+    <rect x="80" y="462" width="236" height="46" rx="23" fill="#00C8FF" fill-opacity="0.12" stroke="#00C8FF" stroke-opacity="0.75" stroke-width="1.5"/>
+    <text x="198" y="492" text-anchor="middle" fill="#BFEFFF">Free &amp; open source</text>
+    <rect x="332" y="462" width="330" height="46" rx="23" fill="#7B2FF7" fill-opacity="0.2" stroke="#A47BFF" stroke-opacity="0.85" stroke-width="1.5"/>
+    <text x="497" y="492" text-anchor="middle" fill="#E6DBFF">Premium API &amp; custom builds</text>
+  </g>
+
+  <!-- footer -->
+  <text x="80" y="584" font-size="21" fill="#8FA3BF">github.com/Mahdi-hasan-shuvo/linkedin-scraper-no-selenium</text>
+  <text x="1200" y="584" font-size="18" fill="#6B7F9C" text-anchor="end">Unofficial · not affiliated with LinkedIn</text>
+
+  <!-- flow: company page -> requests -> leads.csv -->
+  <g>
+    <!-- node 1 -->
+    <rect x="840" y="112" width="360" height="92" rx="18" fill="#111B2E" stroke="#27364F" stroke-width="1.5"/>
+    <circle cx="892" cy="158" r="26" fill="#0A66C2" fill-opacity="0.28"/>
+    <g stroke="#7CCBFF" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="881" y="144" width="22" height="28" rx="2.5"/>
+      <path d="M887 152h3M894 152h3M887 159h3M894 159h3M890 172v-6h4v6"/>
+    </g>
+    <text x="934" y="153" font-size="25" font-weight="700" fill="#FFFFFF">Company page URL</text>
+    <text x="934" y="181" font-size="18" fill="#9FB3D1">public page → company ID</text>
+
+    <!-- arrow -->
+    <path d="M1020 212v24m-9-9 9 10 9-10" stroke="#4FC3F7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- node 2 -->
+    <rect x="840" y="246" width="360" height="92" rx="18" fill="#111B2E" stroke="#27364F" stroke-width="1.5"/>
+    <circle cx="892" cy="292" r="26" fill="#FF9F1A" fill-opacity="0.2"/>
+    <polygon points="896,273 880,296 890,296 887,311 904,288 894,288" fill="url(#sp-bolt)"/>
+    <text x="934" y="287" font-size="25" font-weight="700" fill="#FFFFFF">Python + requests</text>
+    <text x="934" y="315" font-size="18" fill="#9FB3D1">no browser · no Selenium</text>
+
+    <!-- arrow -->
+    <path d="M1020 346v24m-9-9 9 10 9-10" stroke="#9B8CFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- node 3 -->
+    <rect x="840" y="380" width="360" height="118" rx="18" fill="#111B2E" stroke="#27364F" stroke-width="1.5"/>
+    <circle cx="892" cy="426" r="26" fill="#7B2FF7" fill-opacity="0.3"/>
+    <g stroke="#C9B8FF" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="879" y="414" width="26" height="24" rx="3"/>
+      <path d="M879 422h26M879 430h26M888 414v24"/>
+    </g>
+    <text x="934" y="421" font-size="25" font-weight="700" fill="#FFFFFF">leads.csv</text>
+    <text x="934" y="449" font-size="18" fill="#9FB3D1">Profile Link · Name</text>
+    <text x="934" y="474" font-size="18" fill="#9FB3D1">Designation · Location</text>
+  </g>
+</svg>

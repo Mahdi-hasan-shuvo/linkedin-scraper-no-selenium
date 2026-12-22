@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">LinkedIn Scraper (No Selenium) project logo</title>
+  <defs>
+    <linearGradient id="logo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A66C2"/>
+      <stop offset="0.55" stop-color="#00B4F0"/>
+      <stop offset="1" stop-color="#7B2FF7"/>
+    </linearGradient>
+    <linearGradient id="logo-bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="1" stop-color="#FF9F1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#logo-bg)"/>
+  <!-- structured rows: the data that comes out -->
+  <rect x="80" y="62" width="28" height="10" rx="5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="70" y="78" width="38" height="10" rx="5" fill="#FFFFFF" opacity="0.78"/>
+  <rect x="60" y="94" width="48" height="10" rx="5" fill="#FFFFFF" opacity="0.6"/>
+  <!-- bolt: fast, browser-free requests -->
+  <polygon points="60,14 24,72 48,72 40,114 80,54 55,54" fill="url(#logo-bolt)" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

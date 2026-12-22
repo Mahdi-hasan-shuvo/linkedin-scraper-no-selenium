@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Premium, API access and custom development
+    url: https://mahdi-hasan-shuvo.github.io/
+    about: Pricing, paid API access, custom scrapers and business inquiries. Contact the author directly.
+  - name: Report a security problem
+    url: https://github.com/Mahdi-hasan-shuvo/linkedin-scraper-no-selenium/security/policy
+    about: Please report vulnerabilities privately, as described in the security policy.
+  - name: Setup and configuration guide
+    url: https://github.com/Mahdi-hasan-shuvo/linkedin-scraper-no-selenium/blob/main/docs/configuration.md
+    about: Cookie setup, settings and the full error reference.
